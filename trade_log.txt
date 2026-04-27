@@ -1,0 +1,60 @@
+2025-12-21 13:11:46 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_btcusdt_v1.zip
+2025-12-21 13:11:49 UTC | INFO | Model loaded successfully!
+2025-12-21 13:11:49 UTC | INFO | === Live BTC/USDT Trader Initialized ===
+2025-12-21 13:11:49 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-21 13:11:50 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-21 13:11:50 UTC | INFO | Current position: LONG (BTC)
+2025-12-21 13:11:50 UTC | INFO | --- Run started at 2025-12-21 09:11:50.262598+00:00 UTC ---
+2025-12-21 13:11:50 UTC | WARNING | Only 47 days available. Padding with oldest row to reach 50.
+2025-12-21 13:11:50 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-21 13:11:50 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-21 13:11:50 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-21 13:11:50 UTC | INFO | Current position: LONG (BTC)
+2025-12-21 13:21:53 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_btcusdt_v1.zip
+2025-12-21 13:21:55 UTC | INFO | Model loaded successfully!
+2025-12-21 13:21:56 UTC | INFO | === Live BTC/USDT Trader Initialized ===
+2025-12-21 13:21:56 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-21 13:21:56 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-21 13:21:56 UTC | INFO | Current position: LONG (BTC)
+2025-12-21 13:21:56 UTC | INFO | --- Run started at 2025-12-21 09:21:56.730196+00:00 UTC ---
+2025-12-21 13:21:56 UTC | WARNING | Only 47 days available. Padding with oldest row to reach 50.
+2025-12-21 13:21:56 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-21 13:21:56 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-21 13:21:57 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-21 13:21:57 UTC | INFO | Current position: LONG (BTC)
+2025-12-21 13:22:07 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_btcusdt_v1.zip
+2025-12-21 13:22:10 UTC | INFO | Model loaded successfully!
+2025-12-21 13:22:11 UTC | INFO | === Live BTC/USDT Trader Initialized ===
+2025-12-21 13:22:11 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-21 13:22:11 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-21 13:22:11 UTC | INFO | Current position: LONG (BTC)
+2025-12-21 13:22:11 UTC | INFO | --- Run started at 2025-12-21 09:22:11.383298+00:00 UTC ---
+2025-12-21 13:22:11 UTC | WARNING | Only 47 days available. Padding with oldest row to reach 50.
+2025-12-21 13:22:11 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-21 13:22:11 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-21 13:22:11 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-21 13:22:11 UTC | INFO | Current position: LONG (BTC)
+2025-12-22 09:13:30 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_btcusdt_v1.zip
+2025-12-22 09:13:39 UTC | INFO | Model loaded successfully!
+2025-12-22 09:13:40 UTC | INFO | === Live BTC/USDT Trader Initialized ===
+2025-12-22 09:13:40 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-22 09:13:41 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-22 09:13:41 UTC | INFO | Current position: LONG (BTC)
+2025-12-22 09:13:41 UTC | INFO | --- Run started at 2025-12-22 05:13:41.191908+00:00 UTC ---
+2025-12-22 09:13:41 UTC | WARNING | Only 48 days available. Padding with oldest row to reach 50.
+2025-12-22 09:13:41 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-22 09:13:41 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-22 09:13:42 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-22 09:13:42 UTC | INFO | Current position: LONG (BTC)
+2025-12-22 09:24:14 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_btcusdt_v1.zip
+2025-12-22 09:24:19 UTC | INFO | Model loaded successfully!
+2025-12-22 09:24:20 UTC | INFO | === Live BTC/USDT Trader Initialized ===
+2025-12-22 09:24:20 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-22 09:24:21 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-22 09:24:21 UTC | INFO | Current position: LONG (BTC)
+2025-12-22 09:24:21 UTC | INFO | --- Run started at 2025-12-22 05:24:21.003420+00:00 UTC ---
+2025-12-22 09:24:21 UTC | WARNING | Only 48 days available. Padding with oldest row to reach 50.
+2025-12-22 09:24:21 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-22 09:24:21 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-22 09:24:21 UTC | INFO | BTC: 1.000000 | USDT: 10000.00
+2025-12-22 09:24:21 UTC | INFO | Current position: LONG (BTC)

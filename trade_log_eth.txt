@@ -1,0 +1,801 @@
+2025-12-22 10:03:29 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt_v1.zip
+2025-12-22 10:04:44 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-22 10:04:46 UTC | INFO | Model loaded successfully!
+2025-12-22 10:04:47 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-22 10:04:47 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-22 10:04:48 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-22 10:04:48 UTC | INFO | Current position: LONG (ETH)
+2025-12-22 10:04:48 UTC | INFO | --- Run started at 2025-12-22 06:04:48.185723+00:00 UTC ---
+2025-12-22 10:04:48 UTC | WARNING | Only 48 days available. Padding with oldest row to reach 50.
+2025-12-22 10:04:48 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-22 10:04:48 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-22 10:04:48 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-22 10:04:48 UTC | INFO | Current position: LONG (ETH)
+2025-12-23 09:00:30 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-23 09:00:38 UTC | INFO | Model loaded successfully!
+2025-12-23 09:00:39 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-23 09:00:39 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-23 09:00:39 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-23 09:00:39 UTC | INFO | Current position: LONG (ETH)
+2025-12-23 09:00:39 UTC | INFO | --- Run started at 2025-12-23 05:00:39.737338+00:00 UTC ---
+2025-12-23 09:00:39 UTC | WARNING | Only 49 days available. Padding with oldest row to reach 50.
+2025-12-23 09:00:39 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-23 09:00:39 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-23 09:00:40 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-23 09:00:40 UTC | INFO | Current position: LONG (ETH)
+2025-12-24 09:00:28 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-24 09:00:36 UTC | INFO | Model loaded successfully!
+2025-12-24 09:00:37 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-24 09:00:37 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-24 09:00:37 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-24 09:00:37 UTC | INFO | Current position: LONG (ETH)
+2025-12-24 09:00:37 UTC | INFO | --- Run started at 2025-12-24 05:00:37.801345+00:00 UTC ---
+2025-12-24 09:00:38 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-24 09:00:38 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-24 09:00:38 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-24 09:00:38 UTC | INFO | Current position: LONG (ETH)
+2025-12-25 09:32:06 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-25 09:32:20 UTC | INFO | Model loaded successfully!
+2025-12-25 09:32:21 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-25 09:32:21 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-25 09:32:21 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-25 09:32:21 UTC | INFO | Current position: LONG (ETH)
+2025-12-25 09:32:21 UTC | INFO | --- Run started at 2025-12-25 05:32:21.814905+00:00 UTC ---
+2025-12-25 09:32:22 UTC | INFO | Model Action: 1 \u2192 BUY
+2025-12-25 09:32:22 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2025-12-25 09:32:22 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-25 09:32:22 UTC | INFO | Current position: LONG (ETH)
+2025-12-28 09:00:47 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-28 09:00:54 UTC | INFO | Model loaded successfully!
+2025-12-28 09:00:54 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-28 09:00:54 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-28 09:00:55 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-28 09:00:55 UTC | INFO | Current position: LONG (ETH)
+2025-12-28 09:00:55 UTC | INFO | --- Run started at 2025-12-28 05:00:55.199945+00:00 UTC ---
+2025-12-28 09:00:55 UTC | INFO | Model Action: 0 \u2192 HOLD
+2025-12-28 09:00:55 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2025-12-28 09:00:55 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-28 09:00:55 UTC | INFO | Current position: LONG (ETH)
+2025-12-29 10:00:32 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-29 10:00:43 UTC | INFO | Model loaded successfully!
+2025-12-29 10:00:44 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-29 10:00:44 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-29 10:00:44 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-29 10:00:44 UTC | INFO | Current position: LONG (ETH)
+2025-12-29 10:00:44 UTC | INFO | --- Run started at 2025-12-29 06:00:44.429913+00:00 UTC ---
+2025-12-29 10:00:44 UTC | INFO | Model Action: 0 \u2192 HOLD
+2025-12-29 10:00:44 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2025-12-29 10:00:45 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-29 10:00:45 UTC | INFO | Current position: LONG (ETH)
+2025-12-30 09:30:13 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-30 09:30:20 UTC | INFO | Model loaded successfully!
+2025-12-30 09:30:21 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-30 09:30:21 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-30 09:30:21 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-30 09:30:21 UTC | INFO | Current position: LONG (ETH)
+2025-12-30 09:30:21 UTC | INFO | --- Run started at 2025-12-30 05:30:21.702721+00:00 UTC ---
+2025-12-30 09:30:22 UTC | INFO | Model Action: 0 \u2192 HOLD
+2025-12-30 09:30:22 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2025-12-30 09:30:22 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-30 09:30:22 UTC | INFO | Current position: LONG (ETH)
+2025-12-31 09:00:23 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2025-12-31 09:00:34 UTC | INFO | Model loaded successfully!
+2025-12-31 09:00:35 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2025-12-31 09:00:35 UTC | INFO | Mode: TESTNET (Fake Money)
+2025-12-31 09:00:35 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-31 09:00:35 UTC | INFO | Current position: LONG (ETH)
+2025-12-31 09:00:35 UTC | INFO | --- Run started at 2025-12-31 05:00:35.998373+00:00 UTC ---
+2025-12-31 09:00:36 UTC | INFO | Model Action: 0 \u2192 HOLD
+2025-12-31 09:00:36 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2025-12-31 09:00:36 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2025-12-31 09:00:36 UTC | INFO | Current position: LONG (ETH)
+2026-01-04 09:00:28 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-04 09:00:35 UTC | INFO | Model loaded successfully!
+2026-01-04 09:00:36 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-04 09:00:36 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-04 09:00:36 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-04 09:00:36 UTC | INFO | Current position: LONG (ETH)
+2026-01-04 09:00:36 UTC | INFO | --- Run started at 2026-01-04 05:00:36.752182+00:00 UTC ---
+2026-01-04 09:00:37 UTC | INFO | Model Action: 0 \u2192 HOLD
+2026-01-04 09:00:37 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2026-01-04 09:00:37 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-04 09:00:37 UTC | INFO | Current position: LONG (ETH)
+2026-01-05 09:22:56 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-05 09:23:07 UTC | INFO | Model loaded successfully!
+2026-01-05 09:23:08 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-05 09:23:08 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-05 09:23:08 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-05 09:23:08 UTC | INFO | Current position: LONG (ETH)
+2026-01-05 09:23:08 UTC | INFO | --- Run started at 2026-01-05 05:23:08.885744+00:00 UTC ---
+2026-01-05 09:23:09 UTC | INFO | Model Action: 0 \u2192 HOLD
+2026-01-05 09:23:09 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2026-01-05 09:23:09 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-05 09:23:09 UTC | INFO | Current position: LONG (ETH)
+2026-01-06 09:00:33 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-06 09:00:41 UTC | INFO | Model loaded successfully!
+2026-01-06 09:00:42 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-06 09:00:42 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-06 09:00:43 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-06 09:00:43 UTC | INFO | Current position: LONG (ETH)
+2026-01-06 09:00:43 UTC | INFO | --- Run started at 2026-01-06 05:00:43.315954+00:00 UTC ---
+2026-01-06 09:00:43 UTC | INFO | Model Action: 0 \u2192 HOLD
+2026-01-06 09:00:43 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2026-01-06 09:00:43 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-06 09:00:43 UTC | INFO | Current position: LONG (ETH)
+2026-01-07 09:11:10 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-07 09:11:26 UTC | INFO | Model loaded successfully!
+2026-01-07 09:11:27 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-07 09:11:27 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-07 09:11:27 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-07 09:11:27 UTC | INFO | Current position: LONG (ETH)
+2026-01-07 09:11:27 UTC | INFO | --- Run started at 2026-01-07 05:11:27.669665+00:00 UTC ---
+2026-01-07 09:11:27 UTC | INFO | Model Action: 2 \u2192 SELL
+2026-01-07 09:11:28 UTC | INFO | SELL ORDER EXECUTED: [{'price': '3253.27000000', 'qty': '0.42760000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758323}, {'price': '3253.26000000', 'qty': '0.05160000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758324}, {'price': '3253.25000000', 'qty': '0.01480000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758325}, {'price': '3253.24000000', 'qty': '0.00680000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758326}, {'price': '3253.23000000', 'qty': '0.03320000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758327}, {'price': '3253.20000000', 'qty': '0.01320000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758328}, {'price': '3253.19000000', 'qty': '0.00680000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758329}, {'price': '3253.18000000', 'qty': '0.00680000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758330}, {'price': '3253.15000000', 'qty': '0.01320000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758331}, {'price': '3253.13000000', 'qty': '0.07040000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758332}, {'price': '3250.89000000', 'qty': '0.03080000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758333}, {'price': '3245.99000000', 'qty': '0.00330000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758334}, {'price': '3239.13000000', 'qty': '0.00300000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758335}, {'price': '3210.21000000', 'qty': '0.00310000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758336}, {'price': '3181.29000000', 'qty': '0.00310000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758337}, {'price': '3152.37000000', 'qty': '0.00310000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758338}, {'price': '3123.45000000', 'qty': '0.00320000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758339}, {'price': '1701.59000000', 'qty': '0.00640000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758340}, {'price': '1701.59000000', 'qty': '0.00640000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758341}, {'price': '1701.59000000', 'qty': '0.00640000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758342}, {'price': '1701.59000000', 'qty': '0.00640000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758343}, {'price': '1701.59000000', 'qty': '0.00640000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758344}, {'price': '1568.04000000', 'qty': '0.00760000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758345}, {'price': '1568.04000000', 'qty': '0.00760000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758346}, {'price': '1568.04000000', 'qty': '0.00760000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758347}, {'price': '1568.04000000', 'qty': '0.00760000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758348}, {'price': '1429.54000000', 'qty': '0.00550000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758349}, {'price': '1429.54000000', 'qty': '0.00550000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758350}, {'price': '1429.54000000', 'qty': '0.00550000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758351}, {'price': '1429.54000000', 'qty': '0.00550000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758352}, {'price': '1429.54000000', 'qty': '0.00550000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758353}, {'price': '1291.04000000', 'qty': '0.00710000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758354}, {'price': '1291.04000000', 'qty': '0.00710000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758355}, {'price': '1291.04000000', 'qty': '0.00710000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758356}, {'price': '1291.04000000', 'qty': '0.00710000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758357}, {'price': '1152.53000000', 'qty': '0.00690000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758358}, {'price': '1152.53000000', 'qty': '0.00690000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758359}, {'price': '1152.53000000', 'qty': '0.00690000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758360}, {'price': '1152.53000000', 'qty': '0.00690000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758361}, {'price': '1152.53000000', 'qty': '0.00690000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758362}, {'price': '1018.98000000', 'qty': '0.00960000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758363}, {'price': '1018.98000000', 'qty': '0.00960000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758364}, {'price': '1018.98000000', 'qty': '0.00960000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758365}, {'price': '1018.98000000', 'qty': '0.00960000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758366}, {'price': '880.48000000', 'qty': '0.01360000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758367}, {'price': '880.48000000', 'qty': '0.01360000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758368}, {'price': '880.48000000', 'qty': '0.01360000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758369}, {'price': '880.48000000', 'qty': '0.01360000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758370}, {'price': '880.48000000', 'qty': '0.01360000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758371}, {'price': '741.97000000', 'qty': '0.01340000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758372}, {'price': '741.97000000', 'qty': '0.01340000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758373}, {'price': '741.97000000', 'qty': '0.01340000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758374}, {'price': '741.97000000', 'qty': '0.00160000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 7758375}]
+2026-01-07 09:11:29 UTC | INFO | ETH: 0.005000 | USDT: 12604.40
+2026-01-07 09:11:29 UTC | INFO | Current position: LONG (ETH)
+2026-01-08 09:00:25 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-08 09:00:32 UTC | INFO | Model loaded successfully!
+2026-01-08 09:00:33 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-08 09:00:33 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-08 09:00:33 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-08 09:00:33 UTC | INFO | Current position: LONG (ETH)
+2026-01-08 09:00:33 UTC | INFO | --- Run started at 2026-01-08 05:00:33.794535+00:00 UTC ---
+2026-01-08 09:00:33 UTC | WARNING | Only 2 days available. Padding with oldest row to reach 50.
+2026-01-08 09:00:34 UTC | INFO | Model Action: 0 \u2192 HOLD
+2026-01-08 09:00:34 UTC | INFO | HOLD (no action needed) - Action: 0, Position: LONG
+2026-01-08 09:00:34 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-08 09:00:34 UTC | INFO | Current position: LONG (ETH)
+2026-01-11 09:11:15 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-11 09:11:22 UTC | INFO | Model loaded successfully!
+2026-01-11 09:11:23 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-11 09:11:23 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-11 09:11:23 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-11 09:11:23 UTC | INFO | Current position: LONG (ETH)
+2026-01-11 09:11:23 UTC | INFO | --- Run started at 2026-01-11 05:11:23.804421+00:00 UTC ---
+2026-01-11 09:11:24 UTC | WARNING | Only 5 days available. Padding with oldest row to reach 50.
+2026-01-11 09:11:24 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-11 09:11:24 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-11 09:11:24 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-11 09:11:24 UTC | INFO | Current position: LONG (ETH)
+2026-01-12 09:23:39 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-12 09:23:50 UTC | INFO | Model loaded successfully!
+2026-01-12 09:23:51 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-12 09:23:51 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-12 09:23:51 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-12 09:23:51 UTC | INFO | Current position: LONG (ETH)
+2026-01-12 09:23:51 UTC | INFO | --- Run started at 2026-01-12 05:23:51.734724+00:00 UTC ---
+2026-01-12 09:23:51 UTC | WARNING | Only 6 days available. Padding with oldest row to reach 50.
+2026-01-12 09:23:51 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-12 09:23:51 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-12 09:23:52 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-12 09:23:52 UTC | INFO | Current position: LONG (ETH)
+2026-01-13 09:06:09 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-13 09:06:18 UTC | INFO | Model loaded successfully!
+2026-01-13 09:06:19 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-13 09:06:19 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-13 09:06:19 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-13 09:06:19 UTC | INFO | Current position: LONG (ETH)
+2026-01-13 09:06:19 UTC | INFO | --- Run started at 2026-01-13 05:06:19.866314+00:00 UTC ---
+2026-01-13 09:06:20 UTC | WARNING | Only 7 days available. Padding with oldest row to reach 50.
+2026-01-13 09:06:20 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-13 09:06:20 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-13 09:06:20 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-13 09:06:20 UTC | INFO | Current position: LONG (ETH)
+2026-01-14 09:12:41 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-14 09:12:54 UTC | INFO | Model loaded successfully!
+2026-01-14 09:12:55 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-14 09:12:55 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-14 09:12:55 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-14 09:12:55 UTC | INFO | Current position: LONG (ETH)
+2026-01-14 09:12:55 UTC | INFO | --- Run started at 2026-01-14 05:12:55.705185+00:00 UTC ---
+2026-01-14 09:12:55 UTC | WARNING | Only 8 days available. Padding with oldest row to reach 50.
+2026-01-14 09:12:55 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-14 09:12:55 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-14 09:12:56 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-14 09:12:56 UTC | INFO | Current position: LONG (ETH)
+2026-01-15 09:11:09 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-15 09:11:19 UTC | INFO | Model loaded successfully!
+2026-01-15 09:11:19 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-15 09:11:19 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-15 09:11:20 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-15 09:11:20 UTC | INFO | Current position: LONG (ETH)
+2026-01-15 09:11:20 UTC | INFO | --- Run started at 2026-01-15 05:11:20.484502+00:00 UTC ---
+2026-01-15 09:11:20 UTC | WARNING | Only 9 days available. Padding with oldest row to reach 50.
+2026-01-15 09:11:20 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-15 09:11:20 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-15 09:11:21 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-15 09:11:21 UTC | INFO | Current position: LONG (ETH)
+2026-01-18 09:41:44 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-18 09:41:52 UTC | INFO | Model loaded successfully!
+2026-01-18 09:41:53 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-18 09:41:53 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-18 09:41:53 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-18 09:41:53 UTC | INFO | Current position: LONG (ETH)
+2026-01-18 09:41:53 UTC | INFO | --- Run started at 2026-01-18 05:41:53.936671+00:00 UTC ---
+2026-01-18 09:41:54 UTC | WARNING | Only 12 days available. Padding with oldest row to reach 50.
+2026-01-18 09:41:54 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-18 09:41:54 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-18 09:41:54 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-18 09:41:54 UTC | INFO | Current position: LONG (ETH)
+2026-01-19 09:31:41 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-19 09:31:49 UTC | INFO | Model loaded successfully!
+2026-01-19 09:31:50 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-19 09:31:50 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-19 09:31:52 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-19 09:31:52 UTC | INFO | Current position: LONG (ETH)
+2026-01-19 09:31:52 UTC | INFO | --- Run started at 2026-01-19 05:31:52.478779+00:00 UTC ---
+2026-01-19 09:31:53 UTC | WARNING | Only 13 days available. Padding with oldest row to reach 50.
+2026-01-19 09:31:53 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-19 09:31:53 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-19 09:31:54 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-19 09:31:54 UTC | INFO | Current position: LONG (ETH)
+2026-01-20 09:00:33 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-20 09:00:44 UTC | INFO | Model loaded successfully!
+2026-01-20 09:00:45 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-20 09:00:45 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-20 09:00:46 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-20 09:00:46 UTC | INFO | Current position: LONG (ETH)
+2026-01-20 09:00:46 UTC | INFO | --- Run started at 2026-01-20 05:00:46.559786+00:00 UTC ---
+2026-01-20 09:00:47 UTC | WARNING | Only 14 days available. Padding with oldest row to reach 50.
+2026-01-20 09:00:47 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-20 09:00:47 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-20 09:00:48 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-20 09:00:48 UTC | INFO | Current position: LONG (ETH)
+2026-01-21 09:00:28 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-21 09:00:35 UTC | INFO | Model loaded successfully!
+2026-01-21 09:00:36 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-21 09:00:36 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-21 09:00:36 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-21 09:00:36 UTC | INFO | Current position: LONG (ETH)
+2026-01-21 09:00:36 UTC | INFO | --- Run started at 2026-01-21 05:00:36.944588+00:00 UTC ---
+2026-01-21 09:00:37 UTC | WARNING | Only 15 days available. Padding with oldest row to reach 50.
+2026-01-21 09:00:37 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-21 09:00:37 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-21 09:00:37 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-21 09:00:37 UTC | INFO | Current position: LONG (ETH)
+2026-01-22 09:00:51 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-22 09:01:00 UTC | INFO | Model loaded successfully!
+2026-01-22 09:01:01 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-22 09:01:01 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-22 09:01:02 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-22 09:01:02 UTC | INFO | Current position: LONG (ETH)
+2026-01-22 09:01:02 UTC | INFO | --- Run started at 2026-01-22 05:01:02.361295+00:00 UTC ---
+2026-01-22 09:01:02 UTC | WARNING | Only 16 days available. Padding with oldest row to reach 50.
+2026-01-22 09:01:02 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-22 09:01:02 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-22 09:01:03 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-22 09:01:03 UTC | INFO | Current position: LONG (ETH)
+2026-01-25 09:15:12 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-25 09:15:20 UTC | INFO | Model loaded successfully!
+2026-01-25 09:15:21 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-25 09:15:21 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-25 09:15:21 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-25 09:15:21 UTC | INFO | Current position: LONG (ETH)
+2026-01-25 09:15:21 UTC | INFO | --- Run started at 2026-01-25 05:15:21.357827+00:00 UTC ---
+2026-01-25 09:15:21 UTC | WARNING | Only 19 days available. Padding with oldest row to reach 50.
+2026-01-25 09:15:21 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-25 09:15:21 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-25 09:15:22 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-25 09:15:22 UTC | INFO | Current position: LONG (ETH)
+2026-01-26 09:07:08 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-26 09:07:19 UTC | INFO | Model loaded successfully!
+2026-01-26 09:07:20 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-26 09:07:20 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-26 09:07:20 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-26 09:07:20 UTC | INFO | Current position: LONG (ETH)
+2026-01-26 09:07:20 UTC | INFO | --- Run started at 2026-01-26 05:07:20.801432+00:00 UTC ---
+2026-01-26 09:07:20 UTC | WARNING | Only 20 days available. Padding with oldest row to reach 50.
+2026-01-26 09:07:21 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-26 09:07:21 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-26 09:07:21 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-26 09:07:21 UTC | INFO | Current position: LONG (ETH)
+2026-01-27 09:02:11 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-27 09:02:20 UTC | INFO | Model loaded successfully!
+2026-01-27 09:02:21 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-27 09:02:21 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-27 09:02:21 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-27 09:02:21 UTC | INFO | Current position: LONG (ETH)
+2026-01-27 09:02:21 UTC | INFO | --- Run started at 2026-01-27 05:02:21.703846+00:00 UTC ---
+2026-01-27 09:02:21 UTC | WARNING | Only 21 days available. Padding with oldest row to reach 50.
+2026-01-27 09:02:21 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-27 09:02:21 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-27 09:02:22 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-27 09:02:22 UTC | INFO | Current position: LONG (ETH)
+2026-01-28 09:17:42 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-28 09:17:50 UTC | INFO | Model loaded successfully!
+2026-01-28 09:17:50 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-28 09:17:50 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-28 09:17:51 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-28 09:17:51 UTC | INFO | Current position: LONG (ETH)
+2026-01-28 09:17:51 UTC | INFO | --- Run started at 2026-01-28 05:17:51.236593+00:00 UTC ---
+2026-01-28 09:17:51 UTC | WARNING | Only 22 days available. Padding with oldest row to reach 50.
+2026-01-28 09:17:51 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-28 09:17:51 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-28 09:17:52 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-28 09:17:52 UTC | INFO | Current position: LONG (ETH)
+2026-01-29 09:05:10 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-01-29 09:05:26 UTC | INFO | Model loaded successfully!
+2026-01-29 09:05:27 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-01-29 09:05:27 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-01-29 09:05:27 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-29 09:05:27 UTC | INFO | Current position: LONG (ETH)
+2026-01-29 09:05:27 UTC | INFO | --- Run started at 2026-01-29 05:05:27.787642+00:00 UTC ---
+2026-01-29 09:05:28 UTC | WARNING | Only 23 days available. Padding with oldest row to reach 50.
+2026-01-29 09:05:28 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-01-29 09:05:28 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-01-29 09:05:28 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-01-29 09:05:28 UTC | INFO | Current position: LONG (ETH)
+2026-02-01 09:28:06 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-01 09:28:16 UTC | INFO | Model loaded successfully!
+2026-02-01 09:28:17 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-01 09:28:17 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-01 09:28:17 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-01 09:28:17 UTC | INFO | Current position: LONG (ETH)
+2026-02-01 09:28:17 UTC | INFO | --- Run started at 2026-02-01 05:28:17.749278+00:00 UTC ---
+2026-02-01 09:28:18 UTC | WARNING | Only 26 days available. Padding with oldest row to reach 50.
+2026-02-01 09:28:18 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-01 09:28:18 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-01 09:28:19 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-01 09:28:19 UTC | INFO | Current position: LONG (ETH)
+2026-02-02 09:05:59 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-02 09:06:10 UTC | INFO | Model loaded successfully!
+2026-02-02 09:06:11 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-02 09:06:11 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-02 09:06:11 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-02 09:06:11 UTC | INFO | Current position: LONG (ETH)
+2026-02-02 09:06:11 UTC | INFO | --- Run started at 2026-02-02 05:06:11.703765+00:00 UTC ---
+2026-02-02 09:06:11 UTC | WARNING | Only 27 days available. Padding with oldest row to reach 50.
+2026-02-02 09:06:11 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-02 09:06:11 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-02 09:06:12 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-02 09:06:12 UTC | INFO | Current position: LONG (ETH)
+2026-02-03 09:18:33 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-03 09:18:41 UTC | INFO | Model loaded successfully!
+2026-02-03 09:18:42 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-03 09:18:42 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-03 09:18:43 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-03 09:18:43 UTC | INFO | Current position: LONG (ETH)
+2026-02-03 09:18:43 UTC | INFO | --- Run started at 2026-02-03 05:18:43.196766+00:00 UTC ---
+2026-02-03 09:18:43 UTC | WARNING | Only 28 days available. Padding with oldest row to reach 50.
+2026-02-03 09:18:43 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-03 09:18:43 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-03 09:18:43 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-03 09:18:43 UTC | INFO | Current position: LONG (ETH)
+2026-02-04 09:00:29 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-04 09:00:37 UTC | INFO | Model loaded successfully!
+2026-02-04 09:00:37 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-04 09:00:37 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-04 09:00:38 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-04 09:00:38 UTC | INFO | Current position: LONG (ETH)
+2026-02-04 09:00:38 UTC | INFO | --- Run started at 2026-02-04 05:00:38.602179+00:00 UTC ---
+2026-02-04 09:00:38 UTC | WARNING | Only 29 days available. Padding with oldest row to reach 50.
+2026-02-04 09:00:38 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-04 09:00:38 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-04 09:00:39 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-04 09:00:39 UTC | INFO | Current position: LONG (ETH)
+2026-02-05 09:13:16 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-05 09:13:28 UTC | INFO | Model loaded successfully!
+2026-02-05 09:13:29 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-05 09:13:29 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-05 09:13:29 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-02-05 09:13:29 UTC | INFO | Current position: LONG (ETH)
+2026-02-05 09:13:29 UTC | INFO | --- Run started at 2026-02-05 05:13:29.902354+00:00 UTC ---
+2026-02-05 09:13:30 UTC | WARNING | Only 2 days available. Padding with oldest row to reach 50.
+2026-02-05 09:13:30 UTC | INFO | Model Action: 2 \u2192 SELL
+2026-02-05 09:13:30 UTC | INFO | SELL ORDER EXECUTED: [{'price': '2115.00000000', 'qty': '0.99500000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 10284}]
+2026-02-05 09:13:32 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-05 09:13:32 UTC | INFO | Current position: LONG (ETH)
+2026-02-08 09:23:08 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-08 09:23:16 UTC | INFO | Model loaded successfully!
+2026-02-08 09:23:18 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-08 09:23:18 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-08 09:23:19 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-08 09:23:19 UTC | INFO | Current position: LONG (ETH)
+2026-02-08 09:23:19 UTC | INFO | --- Run started at 2026-02-08 05:23:19.238235+00:00 UTC ---
+2026-02-08 09:23:19 UTC | WARNING | Only 5 days available. Padding with oldest row to reach 50.
+2026-02-08 09:23:19 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-08 09:23:19 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-08 09:23:20 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-08 09:23:20 UTC | INFO | Current position: LONG (ETH)
+2026-02-09 09:01:04 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-09 09:01:17 UTC | INFO | Model loaded successfully!
+2026-02-09 09:01:18 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-09 09:01:18 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-09 09:01:19 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-09 09:01:19 UTC | INFO | Current position: LONG (ETH)
+2026-02-09 09:01:19 UTC | INFO | --- Run started at 2026-02-09 05:01:19.106809+00:00 UTC ---
+2026-02-09 09:01:19 UTC | WARNING | Only 6 days available. Padding with oldest row to reach 50.
+2026-02-09 09:01:19 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-09 09:01:19 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-09 09:01:19 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-09 09:01:19 UTC | INFO | Current position: LONG (ETH)
+2026-02-10 09:00:31 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-10 09:00:41 UTC | INFO | Model loaded successfully!
+2026-02-10 09:00:42 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-10 09:00:42 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-10 09:00:42 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-10 09:00:42 UTC | INFO | Current position: LONG (ETH)
+2026-02-10 09:00:42 UTC | INFO | --- Run started at 2026-02-10 05:00:42.793103+00:00 UTC ---
+2026-02-10 09:00:42 UTC | WARNING | Only 7 days available. Padding with oldest row to reach 50.
+2026-02-10 09:00:43 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-10 09:00:43 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-10 09:00:43 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-10 09:00:43 UTC | INFO | Current position: LONG (ETH)
+2026-02-11 09:28:11 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-11 09:28:20 UTC | INFO | Model loaded successfully!
+2026-02-11 09:28:21 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-11 09:28:21 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-11 09:28:22 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-11 09:28:22 UTC | INFO | Current position: LONG (ETH)
+2026-02-11 09:28:22 UTC | INFO | --- Run started at 2026-02-11 05:28:22.211138+00:00 UTC ---
+2026-02-11 09:28:22 UTC | WARNING | Only 8 days available. Padding with oldest row to reach 50.
+2026-02-11 09:28:22 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-11 09:28:22 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-11 09:28:23 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-11 09:28:23 UTC | INFO | Current position: LONG (ETH)
+2026-02-12 09:00:29 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-12 09:00:36 UTC | INFO | Model loaded successfully!
+2026-02-12 09:00:37 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-12 09:00:37 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-12 09:00:38 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-12 09:00:38 UTC | INFO | Current position: LONG (ETH)
+2026-02-12 09:00:38 UTC | INFO | --- Run started at 2026-02-12 05:00:38.212336+00:00 UTC ---
+2026-02-12 09:00:38 UTC | WARNING | Only 9 days available. Padding with oldest row to reach 50.
+2026-02-12 09:00:38 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-12 09:00:38 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-12 09:00:38 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-12 09:00:38 UTC | INFO | Current position: LONG (ETH)
+2026-02-15 09:30:26 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-15 09:30:35 UTC | INFO | Model loaded successfully!
+2026-02-15 09:30:35 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-15 09:30:35 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-15 09:30:36 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-15 09:30:36 UTC | INFO | Current position: LONG (ETH)
+2026-02-15 09:30:36 UTC | INFO | --- Run started at 2026-02-15 05:30:36.619375+00:00 UTC ---
+2026-02-15 09:30:37 UTC | WARNING | Only 12 days available. Padding with oldest row to reach 50.
+2026-02-15 09:30:37 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-15 09:30:37 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-15 09:30:37 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-15 09:30:37 UTC | INFO | Current position: LONG (ETH)
+2026-02-16 09:25:14 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-16 09:25:24 UTC | INFO | Model loaded successfully!
+2026-02-16 09:25:25 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-16 09:25:25 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-16 09:25:25 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-16 09:25:25 UTC | INFO | Current position: LONG (ETH)
+2026-02-16 09:25:25 UTC | INFO | --- Run started at 2026-02-16 05:25:25.524379+00:00 UTC ---
+2026-02-16 09:25:25 UTC | WARNING | Only 13 days available. Padding with oldest row to reach 50.
+2026-02-16 09:25:25 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-16 09:25:25 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-16 09:25:26 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-16 09:25:26 UTC | INFO | Current position: LONG (ETH)
+2026-02-17 09:09:16 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-17 09:09:25 UTC | INFO | Model loaded successfully!
+2026-02-17 09:09:26 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-17 09:09:26 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-17 09:09:26 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-17 09:09:26 UTC | INFO | Current position: LONG (ETH)
+2026-02-17 09:09:26 UTC | INFO | --- Run started at 2026-02-17 05:09:26.612761+00:00 UTC ---
+2026-02-17 09:09:27 UTC | WARNING | Only 14 days available. Padding with oldest row to reach 50.
+2026-02-17 09:09:27 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-17 09:09:27 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-17 09:09:27 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-17 09:09:27 UTC | INFO | Current position: LONG (ETH)
+2026-02-25 09:00:33 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-02-25 09:00:44 UTC | INFO | Model loaded successfully!
+2026-02-25 09:00:45 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-02-25 09:00:45 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-02-25 09:00:46 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-25 09:00:46 UTC | INFO | Current position: LONG (ETH)
+2026-02-25 09:00:46 UTC | INFO | --- Run started at 2026-02-25 05:00:46.101749+00:00 UTC ---
+2026-02-25 09:00:46 UTC | WARNING | Only 22 days available. Padding with oldest row to reach 50.
+2026-02-25 09:00:46 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-02-25 09:00:46 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-02-25 09:00:46 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-02-25 09:00:46 UTC | INFO | Current position: LONG (ETH)
+2026-03-17 09:03:54 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-17 09:04:13 UTC | INFO | Model loaded successfully!
+2026-03-17 09:04:19 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-17 09:04:19 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-17 09:04:19 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-17 09:04:19 UTC | INFO | Current position: LONG (ETH)
+2026-03-17 09:04:19 UTC | INFO | --- Run started at 2026-03-17 05:04:19.876485+00:00 UTC ---
+2026-03-17 09:04:20 UTC | WARNING | Only 42 days available. Padding with oldest row to reach 50.
+2026-03-17 09:04:20 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-17 09:04:20 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-17 09:04:20 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-17 09:04:20 UTC | INFO | Current position: LONG (ETH)
+2026-03-18 10:32:27 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-18 10:32:40 UTC | INFO | Model loaded successfully!
+2026-03-18 10:32:43 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-18 10:32:43 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-18 10:32:44 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-18 10:32:44 UTC | INFO | Current position: LONG (ETH)
+2026-03-18 10:32:44 UTC | INFO | --- Run started at 2026-03-18 06:32:44.010768+00:00 UTC ---
+2026-03-18 10:32:44 UTC | WARNING | Only 43 days available. Padding with oldest row to reach 50.
+2026-03-18 10:32:44 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-18 10:32:44 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-18 10:32:45 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-18 10:32:45 UTC | INFO | Current position: LONG (ETH)
+2026-03-24 09:14:59 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-24 09:15:14 UTC | INFO | Model loaded successfully!
+2026-03-24 09:15:17 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-24 09:15:17 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-24 09:15:17 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-24 09:15:17 UTC | INFO | Current position: LONG (ETH)
+2026-03-24 09:15:17 UTC | INFO | --- Run started at 2026-03-24 05:15:17.448728+00:00 UTC ---
+2026-03-24 09:15:17 UTC | WARNING | Only 49 days available. Padding with oldest row to reach 50.
+2026-03-24 09:15:17 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-24 09:15:17 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-24 09:15:19 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-24 09:15:19 UTC | INFO | Current position: LONG (ETH)
+2026-03-25 09:30:59 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-25 09:31:16 UTC | INFO | Model loaded successfully!
+2026-03-25 09:31:20 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-25 09:31:20 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-25 09:31:20 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-25 09:31:20 UTC | INFO | Current position: LONG (ETH)
+2026-03-25 09:31:20 UTC | INFO | --- Run started at 2026-03-25 05:31:20.555919+00:00 UTC ---
+2026-03-25 09:31:21 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-25 09:31:21 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-25 09:31:21 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-25 09:31:21 UTC | INFO | Current position: LONG (ETH)
+2026-03-26 09:47:00 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-26 09:47:27 UTC | INFO | Model loaded successfully!
+2026-03-26 09:47:31 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-26 09:47:31 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-26 09:47:31 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-26 09:47:31 UTC | INFO | Current position: LONG (ETH)
+2026-03-26 09:47:31 UTC | INFO | --- Run started at 2026-03-26 05:47:31.898315+00:00 UTC ---
+2026-03-26 09:47:32 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-26 09:47:32 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-26 09:47:32 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-26 09:47:32 UTC | INFO | Current position: LONG (ETH)
+2026-03-29 09:05:04 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-29 09:05:23 UTC | INFO | Model loaded successfully!
+2026-03-29 09:05:26 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-29 09:05:26 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-29 09:05:26 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-29 09:05:26 UTC | INFO | Current position: LONG (ETH)
+2026-03-29 09:05:26 UTC | INFO | --- Run started at 2026-03-29 05:05:26.647440+00:00 UTC ---
+2026-03-29 09:05:27 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-29 09:05:27 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-29 09:05:27 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-29 09:05:27 UTC | INFO | Current position: LONG (ETH)
+2026-03-30 09:59:03 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-30 09:59:14 UTC | INFO | Model loaded successfully!
+2026-03-30 09:59:16 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-30 09:59:16 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-30 09:59:17 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-30 09:59:17 UTC | INFO | Current position: LONG (ETH)
+2026-03-30 09:59:17 UTC | INFO | --- Run started at 2026-03-30 05:59:17.004097+00:00 UTC ---
+2026-03-30 09:59:17 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-30 09:59:17 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-30 09:59:17 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-30 09:59:17 UTC | INFO | Current position: LONG (ETH)
+2026-03-31 09:23:30 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-03-31 09:23:49 UTC | INFO | Model loaded successfully!
+2026-03-31 09:23:52 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-03-31 09:23:52 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-03-31 09:23:52 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-31 09:23:52 UTC | INFO | Current position: LONG (ETH)
+2026-03-31 09:23:52 UTC | INFO | --- Run started at 2026-03-31 05:23:52.861466+00:00 UTC ---
+2026-03-31 09:23:53 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-03-31 09:23:53 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-03-31 09:23:53 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-03-31 09:23:53 UTC | INFO | Current position: LONG (ETH)
+2026-04-01 09:30:39 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-01 09:30:58 UTC | INFO | Model loaded successfully!
+2026-04-01 09:31:01 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-01 09:31:01 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-01 09:31:02 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-04-01 09:31:02 UTC | INFO | Current position: LONG (ETH)
+2026-04-01 09:31:02 UTC | INFO | --- Run started at 2026-04-01 05:31:02.263783+00:00 UTC ---
+2026-04-01 09:31:02 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-01 09:31:02 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-01 09:31:03 UTC | INFO | ETH: 0.005000 | USDT: 12104.42
+2026-04-01 09:31:03 UTC | INFO | Current position: LONG (ETH)
+2026-04-02 09:30:15 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-02 09:30:30 UTC | INFO | Model loaded successfully!
+2026-04-02 09:30:33 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-02 09:30:33 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-02 09:30:34 UTC | INFO | ETH: 1.000000 | USDT: 10000.00
+2026-04-02 09:30:34 UTC | INFO | Current position: LONG (ETH)
+2026-04-02 09:30:34 UTC | INFO | --- Run started at 2026-04-02 05:30:34.009097+00:00 UTC ---
+2026-04-02 09:30:34 UTC | WARNING | Only 2 days available. Padding with oldest row to reach 50.
+2026-04-02 09:30:34 UTC | INFO | Model Action: 2 \u2192 SELL
+2026-04-02 09:30:34 UTC | INFO | SELL ORDER EXECUTED: [{'price': '2047.26000000', 'qty': '0.99500000', 'commission': '0.00000000', 'commissionAsset': 'USDT', 'tradeId': 16852}]
+2026-04-02 09:30:37 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-02 09:30:37 UTC | INFO | Current position: LONG (ETH)
+2026-04-05 09:45:50 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-05 09:46:04 UTC | INFO | Model loaded successfully!
+2026-04-05 09:46:06 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-05 09:46:06 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-05 09:46:07 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-05 09:46:07 UTC | INFO | Current position: LONG (ETH)
+2026-04-05 09:46:07 UTC | INFO | --- Run started at 2026-04-05 05:46:07.591867+00:00 UTC ---
+2026-04-05 09:46:08 UTC | WARNING | Only 5 days available. Padding with oldest row to reach 50.
+2026-04-05 09:46:08 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-05 09:46:08 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-05 09:46:08 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-05 09:46:08 UTC | INFO | Current position: LONG (ETH)
+2026-04-06 09:41:55 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-06 09:42:09 UTC | INFO | Model loaded successfully!
+2026-04-06 09:42:11 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-06 09:42:12 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-06 09:42:12 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-06 09:42:12 UTC | INFO | Current position: LONG (ETH)
+2026-04-06 09:42:12 UTC | INFO | --- Run started at 2026-04-06 05:42:12.676795+00:00 UTC ---
+2026-04-06 09:42:13 UTC | WARNING | Only 6 days available. Padding with oldest row to reach 50.
+2026-04-06 09:42:13 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-06 09:42:13 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-06 09:42:13 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-06 09:42:13 UTC | INFO | Current position: LONG (ETH)
+2026-04-07 09:28:02 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-07 09:28:15 UTC | INFO | Model loaded successfully!
+2026-04-07 09:28:17 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-07 09:28:17 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-07 09:28:18 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-07 09:28:18 UTC | INFO | Current position: LONG (ETH)
+2026-04-07 09:28:18 UTC | INFO | --- Run started at 2026-04-07 05:28:18.368152+00:00 UTC ---
+2026-04-07 09:28:18 UTC | WARNING | Only 7 days available. Padding with oldest row to reach 50.
+2026-04-07 09:28:18 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-07 09:28:18 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-07 09:28:19 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-07 09:28:19 UTC | INFO | Current position: LONG (ETH)
+2026-04-08 11:11:19 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-08 11:11:31 UTC | INFO | Model loaded successfully!
+2026-04-08 11:11:34 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-08 11:11:34 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-08 11:11:34 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-08 11:11:34 UTC | INFO | Current position: LONG (ETH)
+2026-04-08 11:11:34 UTC | INFO | --- Run started at 2026-04-08 07:11:34.569501+00:00 UTC ---
+2026-04-08 11:11:35 UTC | WARNING | Only 8 days available. Padding with oldest row to reach 50.
+2026-04-08 11:11:35 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-08 11:11:35 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-08 11:11:35 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-08 11:11:35 UTC | INFO | Current position: LONG (ETH)
+2026-04-09 09:25:59 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-09 09:26:16 UTC | INFO | Model loaded successfully!
+2026-04-09 09:26:18 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-09 09:26:18 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-09 09:26:18 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-09 09:26:18 UTC | INFO | Current position: LONG (ETH)
+2026-04-09 09:26:18 UTC | INFO | --- Run started at 2026-04-09 05:26:18.807771+00:00 UTC ---
+2026-04-09 09:26:18 UTC | WARNING | Only 9 days available. Padding with oldest row to reach 50.
+2026-04-09 09:26:19 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-09 09:26:19 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-09 09:26:19 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-09 09:26:19 UTC | INFO | Current position: LONG (ETH)
+2026-04-12 09:30:24 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-12 09:30:36 UTC | INFO | Model loaded successfully!
+2026-04-12 09:30:38 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-12 09:30:38 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-12 09:30:38 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-12 09:30:38 UTC | INFO | Current position: LONG (ETH)
+2026-04-12 09:30:38 UTC | INFO | --- Run started at 2026-04-12 05:30:38.922850+00:00 UTC ---
+2026-04-12 09:30:39 UTC | WARNING | Only 12 days available. Padding with oldest row to reach 50.
+2026-04-12 09:30:39 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-12 09:30:39 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-12 09:30:39 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-12 09:30:39 UTC | INFO | Current position: LONG (ETH)
+2026-04-13 10:04:55 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-13 10:05:12 UTC | INFO | Model loaded successfully!
+2026-04-13 10:05:14 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-13 10:05:14 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-13 10:05:15 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-13 10:05:15 UTC | INFO | Current position: LONG (ETH)
+2026-04-13 10:05:15 UTC | INFO | --- Run started at 2026-04-13 06:05:15.479902+00:00 UTC ---
+2026-04-13 10:05:15 UTC | WARNING | Only 13 days available. Padding with oldest row to reach 50.
+2026-04-13 10:05:15 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-13 10:05:15 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-13 10:05:16 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-13 10:05:16 UTC | INFO | Current position: LONG (ETH)
+2026-04-15 09:18:08 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-15 09:18:27 UTC | INFO | Model loaded successfully!
+2026-04-15 09:18:29 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-15 09:18:29 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-15 09:18:30 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-15 09:18:30 UTC | INFO | Current position: LONG (ETH)
+2026-04-15 09:18:30 UTC | INFO | --- Run started at 2026-04-15 05:18:30.534940+00:00 UTC ---
+2026-04-15 09:18:31 UTC | WARNING | Only 15 days available. Padding with oldest row to reach 50.
+2026-04-15 09:18:31 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-15 09:18:31 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-15 09:18:31 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-15 09:18:31 UTC | INFO | Current position: LONG (ETH)
+2026-04-16 09:17:28 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-16 09:17:45 UTC | INFO | Model loaded successfully!
+2026-04-16 09:17:47 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-16 09:17:47 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-16 09:17:48 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-16 09:17:48 UTC | INFO | Current position: LONG (ETH)
+2026-04-16 09:17:48 UTC | INFO | --- Run started at 2026-04-16 05:17:48.325258+00:00 UTC ---
+2026-04-16 09:17:48 UTC | WARNING | Only 16 days available. Padding with oldest row to reach 50.
+2026-04-16 09:17:48 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-16 09:17:48 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-16 09:17:49 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-16 09:17:49 UTC | INFO | Current position: LONG (ETH)
+2026-04-19 10:08:33 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-19 10:08:54 UTC | INFO | Model loaded successfully!
+2026-04-19 10:08:57 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-19 10:08:57 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-19 10:08:58 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-19 10:08:58 UTC | INFO | Current position: LONG (ETH)
+2026-04-19 10:08:58 UTC | INFO | --- Run started at 2026-04-19 06:08:58.206292+00:00 UTC ---
+2026-04-19 10:08:59 UTC | WARNING | Only 19 days available. Padding with oldest row to reach 50.
+2026-04-19 10:08:59 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-19 10:08:59 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-19 10:08:59 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-19 10:08:59 UTC | INFO | Current position: LONG (ETH)
+2026-04-20 09:00:39 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-20 09:00:51 UTC | INFO | Model loaded successfully!
+2026-04-20 09:00:53 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-20 09:00:53 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-20 09:00:54 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-20 09:00:54 UTC | INFO | Current position: LONG (ETH)
+2026-04-20 09:00:54 UTC | INFO | --- Run started at 2026-04-20 05:00:54.074924+00:00 UTC ---
+2026-04-20 09:00:54 UTC | WARNING | Only 20 days available. Padding with oldest row to reach 50.
+2026-04-20 09:00:54 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-20 09:00:54 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-20 09:00:54 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-20 09:00:54 UTC | INFO | Current position: LONG (ETH)
+2026-04-21 09:18:48 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-21 09:19:10 UTC | INFO | Model loaded successfully!
+2026-04-21 09:19:13 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-21 09:19:13 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-21 09:19:13 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-21 09:19:13 UTC | INFO | Current position: LONG (ETH)
+2026-04-21 09:19:13 UTC | INFO | --- Run started at 2026-04-21 05:19:13.925516+00:00 UTC ---
+2026-04-21 09:19:14 UTC | WARNING | Only 21 days available. Padding with oldest row to reach 50.
+2026-04-21 09:19:14 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-21 09:19:14 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-21 09:19:14 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-21 09:19:14 UTC | INFO | Current position: LONG (ETH)
+2026-04-22 09:25:58 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-22 09:26:01 UTC | INFO | Model loaded successfully!
+2026-04-22 09:26:01 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-22 09:26:01 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-22 09:26:02 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-22 09:26:02 UTC | INFO | Current position: LONG (ETH)
+2026-04-22 09:26:02 UTC | INFO | --- Run started at 2026-04-22 05:26:02.120249+00:00 UTC ---
+2026-04-22 09:26:02 UTC | WARNING | Only 22 days available. Padding with oldest row to reach 50.
+2026-04-22 09:26:02 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-22 09:26:02 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-22 09:26:03 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-22 09:26:03 UTC | INFO | Current position: LONG (ETH)
+2026-04-23 09:19:22 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-23 09:19:39 UTC | INFO | Model loaded successfully!
+2026-04-23 09:19:42 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-23 09:19:42 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-23 09:19:42 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-23 09:19:42 UTC | INFO | Current position: LONG (ETH)
+2026-04-23 09:19:42 UTC | INFO | --- Run started at 2026-04-23 05:19:42.422763+00:00 UTC ---
+2026-04-23 09:19:42 UTC | WARNING | Only 23 days available. Padding with oldest row to reach 50.
+2026-04-23 09:19:43 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-23 09:19:43 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-23 09:19:43 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-23 09:19:43 UTC | INFO | Current position: LONG (ETH)
+2026-04-26 10:01:27 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-26 10:01:40 UTC | INFO | Model loaded successfully!
+2026-04-26 10:01:43 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-26 10:01:43 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-26 10:01:43 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-26 10:01:43 UTC | INFO | Current position: LONG (ETH)
+2026-04-26 10:01:43 UTC | INFO | --- Run started at 2026-04-26 06:01:43.535105+00:00 UTC ---
+2026-04-26 10:01:43 UTC | WARNING | Only 26 days available. Padding with oldest row to reach 50.
+2026-04-26 10:01:43 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-26 10:01:43 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-26 10:01:44 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-26 10:01:44 UTC | INFO | Current position: LONG (ETH)
+2026-04-27 09:49:08 UTC | INFO | Loading model from C:\Users\mark\rl-trading-bot\models\ppo_ethusdt.zip
+2026-04-27 09:49:23 UTC | INFO | Model loaded successfully!
+2026-04-27 09:49:27 UTC | INFO | === Live ETH/USDT Trader Initialized ===
+2026-04-27 09:49:27 UTC | INFO | Mode: TESTNET (Fake Money)
+2026-04-27 09:49:27 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-27 09:49:27 UTC | INFO | Current position: LONG (ETH)
+2026-04-27 09:49:27 UTC | INFO | --- Run started at 2026-04-27 05:49:27.476109+00:00 UTC ---
+2026-04-27 09:49:27 UTC | WARNING | Only 27 days available. Padding with oldest row to reach 50.
+2026-04-27 09:49:28 UTC | INFO | Model Action: 1 \u2192 BUY
+2026-04-27 09:49:28 UTC | INFO | HOLD (no action needed) - Action: 1, Position: LONG
+2026-04-27 09:49:28 UTC | INFO | ETH: 0.005000 | USDT: 12037.02
+2026-04-27 09:49:28 UTC | INFO | Current position: LONG (ETH)

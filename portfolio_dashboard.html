@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RL Crypto Portfolio Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #121212; color: #e0e0e0; margin: 0; padding: 20px; }
+        h1 { text-align: center; color: #00ff9d; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { background: #1e1e1e; border-radius: 12px; padding: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+        .card h2 { margin: 0 0 15px 0; color: #00ff9d; }
+        .coin { font-size: 1.8em; font-weight: bold; }
+        .position { font-size: 1.4em; margin: 10px 0; }
+        .long { color: #00ff9d; }
+        .flat { color: #ff5252; }
+        .value { font-size: 1.6em; margin: 15px 0; }
+        .pnl-positive { color: #00ff9d; }
+        .pnl-negative { color: #ff5252; }
+        .last-trade { font-size: 0.9em; color: #aaa; }
+        .total { text-align: center; font-size: 2em; margin: 30px 0; color: #00ff9d; }
+        .refresh { text-align: center; margin: 20px; }
+        button { padding: 10px 20px; font-size: 1.1em; background: #00ff9d; color: black; border: none; border-radius: 8px; cursor: pointer; }
+        button:hover { background: #00cc7a; }
+        footer { text-align: center; margin-top: 50px; color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>🤖 RL Crypto Portfolio Dashboard</h1>
+    <div class="container">
+        <div class="total" id="totalValue">Loading portfolio...</div>
+        <div class="grid" id="coinsGrid">
+            <!-- Coins will be injected here -->
+        </div>
+        <div class="refresh">
+            <button onclick="loadDashboard()">🔄 Refresh Now</button>
+            <p>Auto-refresh every 60 seconds</p>
+        </div>
+    </div>
+
+    <footer>Last updated: <span id="lastUpdate">--</span> | Testnet Mode (Fake Money)</footer>
+
+    <script>
+        const coins = [
+            { name: 'BTC', symbol: 'BTCUSDT', logFile: 'trade_log.txt', color: '#f7931a' },
+            { name: 'ETH', symbol: 'ETHUSDT', logFile: 'trade_log_eth.txt', color: '#627eea' }
+            // Add more coins here later: { name: 'SOL', symbol: 'SOLUSDT', logFile: 'trade_log_sol.txt', color: '#00ffa3' },
+        ];
+
+        async function fetchBalance(symbol) {
+            try {
+                const response = await fetch(`https://testnet.binance.vision/api/v3/account`, {
+                    headers: { 'X-MBX-APIKEY': 'your_testnet_key_here' } // We'll skip real API for safety - use log parsing
+                });
+                return { usdt: 10000, coin: 1 }; // Placeholder - we'll use log parsing instead
+            } catch {
+                return null;
+            }
+        }
+
+        function parseLogFile(logContent, coinName) {
+            if (!logContent) return { position: 'UNKNOWN', lastTrade: 'Never', pnl: 0 };
+
+            const lines = logContent.split('\n').reverse();
+            let position = 'FLAT';
+            let lastTrade = 'No trades yet';
+            let pnl = 0;
+
+            for (let line of lines) {
+                if (line.includes('Current position:')) {
+                    position = line.includes('LONG') ? 'LONG' : 'FLAT';
+                }
+                if (line.includes('BUY ORDER EXECUTED') || line.includes('SELL ORDER EXECUTED')) {
+                    lastTrade = line.split('|')[0].trim();
+                    break;
+                }
+            }
+
+            return { position, lastTrade, pnl };
+        }
+
+        async function loadDashboard() {
+            document.getElementById('lastUpdate').textContent = new Date().toLocaleString();
+
+            let totalValue = 0;
+            let gridHTML = '';
+
+            for (let coin of coins) {
+                let logContent = 'Loading...';
+                try {
+                    const response = await fetch(coin.logFile);
+                    logContent = await response.text();
+                } catch (e) {
+                    logContent = 'Log file not found';
+                }
+
+                const status = parseLogFile(logContent, coin.name);
+
+                // Placeholder values - in future we can add real P&L from logs
+                const coinAmount = status.position === 'LONG' ? 1 : 0;
+                const coinValue = coinAmount * 100000; // Fake price for display
+                const usdtValue = status.position === 'FLAT' ? 110000 : 10000;
+                totalValue += coinValue + usdtValue;
+
+                gridHTML += `
+                <div class="card">
+                    <h2 style="color: ${coin.color};">${coin.name}/USDT</h2>
+                    <div class="position ${status.position === 'LONG' ? 'long' : 'flat'}">
+                        ${status.position === 'LONG' ? '🟢 LONG' : '🔴 FLAT'}
+                    </div>
+                    <div class="value">≈ $${(coinValue + usdtValue).toLocaleString()}</div>
+                    <div class="last-trade">Last action: ${status.lastTrade}</div>
+                </div>`;
+            }
+
+            document.getElementById('totalValue').innerHTML = `Total Portfolio ≈ $${totalValue.toLocaleString()} USDT`;
+            document.getElementById('coinsGrid').innerHTML = gridHTML;
+        }
+
+        // Auto refresh every 60 seconds
+        loadDashboard();
+        setInterval(loadDashboard, 60000);
+    </script>
+</body>
+</html>

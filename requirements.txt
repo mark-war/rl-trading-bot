@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+yfinance
+gymnasium
+gym-anytrading
+stable-baselines3[extra]
+torch
